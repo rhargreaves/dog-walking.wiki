@@ -14,8 +14,6 @@
 - GET /dogs/{id} endpoint
 - PUT /dogs/{id} endpoint
 - DELETE /dogs/{id} endpoint
-- Unit tests for CRUD operations
-- API Gateway configuration in Terraform
 
 ## Slice 4: Image Storage
 - S3 bucket configuration in Terraform
