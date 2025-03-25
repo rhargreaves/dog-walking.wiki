@@ -38,5 +38,5 @@
 - Basic dashboards for API performance
 - Alerts for error thresholds
 
-## Slice 8: Additional features
+## Slice 8: Additional Features
 - Anything else that it makes sense to include!
