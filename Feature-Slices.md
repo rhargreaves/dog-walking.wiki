@@ -38,16 +38,5 @@
 - Basic dashboards for API performance
 - Alerts for error thresholds
 
-## Slice 8: Documentation and Demo
-- API documentation
-- Infrastructure diagram
-- Demo script
-- Portfolio write-up with architectural decisions
-
-## Slice 9: Dog Listing with Basic Filtering
-- Create GET /dogs endpoint with pagination
-- Implement optional query parameters for breed and size filtering
-- Update DynamoDB configuration with an appropriate index for efficient filtering
-- Add proper error handling and response formatting
-- Update API documentation for listing endpoint
-- Add integration tests for the listing functionality
+## Slice 8: Additional features
+- Anything else that it makes sense to include!
